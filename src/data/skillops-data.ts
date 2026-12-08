@@ -423,6 +423,72 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     previewDesc: "Scaffolds and audits Model Context Protocol servers, tool schemas, and transport security across TypeScript and Python."
   },
   {
+    id: "design-taste-frontend",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "design-taste-frontend",
+    subtitle: "Anti-slop frontend art direction, typography pairings, and researched palettes from 247 sites",
+    targetPath: "catalog/arch-quality/design-taste-frontend/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add design-taste-frontend",
+    previewTitle: "design-taste-frontend (Skill)",
+    previewDesc: "Replaces generic AI defaults with intentional concepts, typographic scale, and curated palettes from award-winning sites."
+  },
+  {
+    id: "env-secrets-guard",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "env-secrets-guard",
+    subtitle: "Pre-commit credential scanner catching hardcoded tokens, tracked .env, and missing templates",
+    targetPath: "catalog/arch-quality/env-secrets-guard/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add env-secrets-guard",
+    previewTitle: "env-secrets-guard (Skill)",
+    previewDesc: "Scans working tree for unignored secret keys and environment files before commits reach remote repositories."
+  },
+  {
+    id: "web-quality-audit",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "web-quality-audit",
+    subtitle: "Evidence-led Core Web Vitals, WCAG accessibility, technical SEO, and agentic browsing audits",
+    targetPath: "catalog/arch-quality/web-quality-audit/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add web-quality-audit",
+    previewTitle: "web-quality-audit (Skill)",
+    previewDesc: "Audits performance, LCP/INP/CLS metrics, accessibility, and meta tag health with automated AST and DOM inspection."
+  },
+  {
+    id: "postgres-semantic-search",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "postgres-semantic-search",
+    subtitle: "Pgvector, full-text search, BM25, and cross-encoder reranking for production search",
+    targetPath: "catalog/ai-engineering/postgres-semantic-search/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add postgres-semantic-search",
+    previewTitle: "postgres-semantic-search (Skill)",
+    previewDesc: "Implements robust hybrid retrieval pipelines with pgvector iterative scan and tested SQL recipes."
+  },
+  {
+    id: "fastapi-async-guard",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "fastapi-async-guard",
+    subtitle: "Audits FastAPI async route handlers for event-loop blocking calls and untyped dependencies",
+    targetPath: "catalog/python-backend/fastapi-async-guard/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add fastapi-async-guard",
+    previewTitle: "fastapi-async-guard (Skill)",
+    previewDesc: "Prevents synchronous I/O blocking in FastAPI async endpoints and enforces Pydantic v2 validation hygiene."
+  },
+  {
+    id: "context-budget-profiler",
+    category: "skill",
+    slot: "SKILL · v1",
+    title: "context-budget-profiler",
+    subtitle: "Profiles repository Startup Token Tax across rule folders, instructions, and MCP schemas",
+    targetPath: "catalog/token-economy/context-budget-profiler/SKILL.md",
+    previewCmd: "npx skillops-cli@latest add context-budget-profiler",
+    previewTitle: "context-budget-profiler (Skill)",
+    previewDesc: "Eliminates prompt bloat by measuring always-on instruction token usage across CLAUDE.md, AGENTS.md, and IDE rules."
+  },
+  {
     id: "context-scout",
     category: "subagent",
     slot: "AGENT · v1",
@@ -432,6 +498,39 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     previewCmd: "npx skillops-cli@latest add context-scout",
     previewTitle: "context-scout (Subagent)",
     previewDesc: "Read-only codebase exploration specialist that maps architecture boundaries and returns concise file citations without polluting main context."
+  },
+  {
+    id: "security-diff-reviewer",
+    category: "subagent",
+    slot: "AGENT · v1",
+    title: "security-diff-reviewer",
+    subtitle: "Read-only security specialist auditing diffs for OWASP vulnerabilities and secret leaks",
+    targetPath: "catalog/subagents/security-diff-reviewer/SUBAGENT.md",
+    previewCmd: "npx skillops-cli@latest add security-diff-reviewer",
+    previewTitle: "security-diff-reviewer (Subagent)",
+    previewDesc: "Audits staged diffs and pull requests for injection risks, trust-boundary regressions, and exposed tokens in an isolated child window."
+  },
+  {
+    id: "api-contract-verifier",
+    category: "subagent",
+    slot: "AGENT · v1",
+    title: "api-contract-verifier",
+    subtitle: "Cross-stack contract auditor comparing backend schemas against frontend client types",
+    targetPath: "catalog/subagents/api-contract-verifier/SUBAGENT.md",
+    previewCmd: "npx skillops-cli@latest add api-contract-verifier",
+    previewTitle: "api-contract-verifier (Subagent)",
+    previewDesc: "Compares FastAPI/Pydantic route definitions with TypeScript/Zod client callers to prevent payload shape and enum drift."
+  },
+  {
+    id: "test-failure-triager",
+    category: "subagent",
+    slot: "AGENT · v1",
+    title: "test-failure-triager",
+    subtitle: "Clusters noisy test runner output to isolate root assertions and pinpoint broken lines",
+    targetPath: "catalog/subagents/test-failure-triager/SUBAGENT.md",
+    previewCmd: "npx skillops-cli@latest add test-failure-triager",
+    previewTitle: "test-failure-triager (Subagent)",
+    previewDesc: "Absorbs large pytest and Vitest stack traces in child context, returning compact failure clusters and exact file line fixes."
   },
   {
     id: "editor-rules",
